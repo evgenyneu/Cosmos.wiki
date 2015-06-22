@@ -23,3 +23,7 @@ Star settings describe appearance of individual stars in the Cosmos.
 * **starMargin**: Distance between stars. Default: `5`.
 * **starSize**: Size of a single star. Default: `20`.
 * **totalStars**: The maximum number of stars to be shown. Default: `5`.
+
+## Text settings
+
+Use the text settings to style the optional text that is shown on the right edge of the Cosmos.
