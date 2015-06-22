@@ -40,4 +40,4 @@ Touch settings describe the behaviour of Cosmos when used as in input.
 
 * **minTouchRating**: The lowest rating that user can set by touching the stars. Default: `1`.
 
-* **updateOnTouch**:  When `true` the star fill level is updated when user touches the Cosmos view. When `false` the Cosmos view only shows the rating and does not act as an input control. Default: `true`.
+* **updateOnTouch**:  When `true` the star fill level is updated when user touches the Cosmos view. When `false` the Cosmos view only shows the rating and does not act as the input control. Default: `true`.
