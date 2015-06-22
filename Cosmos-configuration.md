@@ -4,7 +4,7 @@
 
 ## Use Storyboard or code
 
-One can configure a Cosmos view directly from the storyboard by using its attributes inspector. Alternatively, all the configuration options are accessible through the `settings` property of the view object.
+One can configure Cosmos view directly from the storyboard by using its attributes inspector. Alternatively, all the configuration options are accessible through the `settings` property of the view object.
 
 ```Swift
 // Set the color of a filled star
