@@ -1,3 +1,21 @@
 <img src='https://raw.githubusercontent.com/exchangegroup/Cosmos/master/graphics/Drawings/Cosmic_Fireball_Falling_Over_ALMA.jpg' width='512' alt='Cosmic Fireball Falling Over ALMA'>
 
 *Cosmic fireball falling over Atacama Large Millimeter Array. The photo was taken by Christoph Malin. Source: [European Southern Observatory](http://www.eso.org/public/images/potw1414a/).*
+
+## Storyboard or code
+
+One can configure a Cosmos view directly from the storyboard by using its attributes inspector. Alternatively, all the configuration options are accessible through the `settings` property of the view object.
+
+```Swift
+// Set the color of a filled star
+view.settings.colorFilled = UIColor.orangeColor()
+```
+
+## Star configuration
+
+* **borderColorEmpty**: Border color of an empty star. Default: "#FF9500" color.
+* **borderWidthEmpty**: Width of the border for the empty star. Default: `1`.
+* **colorEmpty**: Background color of an empty star. Default: transparent.
+* **colorFilled**: Background color of a filled star. Default: "#FF9500" color.
+* **fillMode**: Defines how the star is filled when the rating value is not a whole integer. It can either show full stars, half stars or stars partially filled according to the rating value. Default: `.Full`.
+* **totalStars**: The maximum number of stars to be shown. Default: `5`.
