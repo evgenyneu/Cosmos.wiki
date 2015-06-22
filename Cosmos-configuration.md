@@ -13,10 +13,10 @@ view.settings.colorFilled = UIColor.orangeColor()
 
 ## Star configuration
 
-* **borderColorEmpty**: Border color of an empty star. Default: "#FF9500" color.
+* **borderColorEmpty**: Border color of an empty star. Default: `#FF9500` color.
 * **borderWidthEmpty**: Width of the border for the empty star. Default: `1`.
 * **colorEmpty**: Background color of an empty star. Default: transparent.
-* **colorFilled**: Background color of a filled star. Default: "#FF9500" color.
+* **colorFilled**: Background color of a filled star. Default: `#FF9500` color.
 * **fillMode**: Defines how the star is filled when the rating value is not a whole integer. It can either show full stars, half stars or stars partially filled according to the rating value. Default: `.Full`.
 * **starMargin**: Distance between stars. Default: `5`.
 * **starSize**: Size of a single star. Default: `20`.
