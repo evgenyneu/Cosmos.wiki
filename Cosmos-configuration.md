@@ -21,6 +21,7 @@ Star settings describe appearance of individual stars in the Cosmos.
 * **colorFilled**: Background color of a filled star. Default: `#FF9500` color.
 * **fillMode**: Defines how the star is filled when the rating value is not a whole integer. It can either show full stars, half stars or stars partially filled according to the rating value. Default: `.Full`.
 * **starMargin**: Distance between stars. Default: `5`.
+* **starPoints**: Array of points for drawing the star with size of 100 by 100 pixels. Supply your points if you need to draw a different shape.
 * **starSize**: Size of a single star. Default: `20`.
 * **totalStars**: The maximum number of stars to be shown. Default: `5`.
 
@@ -33,3 +34,10 @@ Use the text settings to style the optional text that is shown on the right edge
 * **textMargin**: Distance between the text and the stars. Default: `5`.
 
 
+## Touch settings
+
+Touch settings describe the behaviour of Cosmos when used as in input.
+
+* **minTouchRating**: The lowest rating that user can set by touching the stars. Default: `1`.
+
+* **updateOnTouch**:  When `true` the star fill level is updated when user touches the Cosmos view. Default: `true`.
