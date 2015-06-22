@@ -11,7 +11,9 @@ One can configure a Cosmos view directly from the storyboard by using its attrib
 view.settings.colorFilled = UIColor.orangeColor()
 ```
 
-## Star configuration
+## Star settings
+
+Star settings describe appearance of individual stars in the Cosmos.
 
 * **borderColorEmpty**: Border color of an empty star. Default: `#FF9500` color.
 * **borderWidthEmpty**: Width of the border for the empty star. Default: `1`.
