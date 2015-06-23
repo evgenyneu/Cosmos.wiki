@@ -29,7 +29,7 @@ Star settings describe appearance of individual stars in the Cosmos.
 
 Use the text settings to style the optional text that is shown on the right edge of the Cosmos.
 
-* **textColor**: Color of the text. Default: `#FF9500` color.
+* **textColor**: Color of the text. Default: `#7F7F7F` color.
 * **textFont**: Font for the text. Default: dynamic type with `UIFontTextStyleFootnote` style.
 * **textMargin**: Distance between the text and the stars. Default: `5`.
 
