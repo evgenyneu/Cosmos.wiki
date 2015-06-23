@@ -8,7 +8,7 @@ One can configure Cosmos view directly from the storyboard using the attributes 
 
 ```Swift
 // Set the color of a filled star
-view.settings.colorFilled = UIColor.orangeColor()
+cosmosView.settings.colorFilled = UIColor.orangeColor()
 ```
 
 ## Star settings
