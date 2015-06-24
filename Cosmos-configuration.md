@@ -4,7 +4,7 @@
 
 ## Use Storyboard or code
 
-One can configure Cosmos view directly from the storyboard using the attributes inspector. Alternatively, all the configuration options are accessible through the `settings` property of the view object.
+One can configure Cosmos view directly from the storyboard using the attributes inspector (not available with Carthage setup). Alternatively, all the configuration options are accessible through the `settings` property of the view object.
 
 ```Swift
 // Set the color of a filled star
