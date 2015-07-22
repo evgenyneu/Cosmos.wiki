@@ -2,7 +2,7 @@ Cosmos is written in Swift 2.0 and requires Xcode 7. Here is how to setup the pr
 
 **Add source (iOS 7+)**
 
-Simply add [DodoDistrib.swift](https://github.com/exchangegroup/Dodo/blob/1.0.17/Distrib/DodoDistrib.swift) file into your Xcode project.
+Simply add [CosmosDistrib.swift](https://github.com/exchangegroup/Cosmos/blob/swift-1/Distrib/CosmosDistrib.swift) file into your Xcode project.
 
 **Setup with Carthage (iOS 8+)**
 
