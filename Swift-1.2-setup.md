@@ -1,5 +1,7 @@
 Cosmos is written in Swift 2.0 and requires Xcode 7. Here is how to setup the previous version that is compatible with Xcode 6 projects.
 
+Note that in Xcode 6 it is not possible to design the cosmos view in the Storyboard, please do it form code instead.
+
 **Add source (iOS 7+)**
 
 Simply add [CosmosDistrib.swift](https://github.com/exchangegroup/Cosmos/blob/swift-1/Distrib/CosmosDistrib.swift) file into your Xcode project.
@@ -13,4 +15,4 @@ Alternatively, add `github "exchangegroup/Dodo" ~> 1.0` to your Cartfile and run
 If you are using CocoaPods add this text to your Podfile and run `pod install`.
 
     use_frameworks!
-    pod 'Dodo', '~> 1.0'
+    pod 'Cosmos', :git => 'https://github.com/exchangegroup/Cosmos.git', :branch => 'swift-1'
