@@ -1,4 +1,4 @@
-<img src='https://raw.githubusercontent.com/exchangegroup/Cosmos/master/graphics/Drawings/Cosmic_Fireball_Falling_Over_ALMA.jpg' width='512' alt='Cosmic Fireball Falling Over ALMA'>
+<img src='https://raw.githubusercontent.com/marketplacer/Cosmos/master/graphics/Drawings/Cosmic_Fireball_Falling_Over_ALMA.jpg' width='512' alt='Cosmic Fireball Falling Over ALMA'>
 
 *Atacama Large Millimeter Array. The photo was taken by Christoph Malin. Source: [European Southern Observatory](http://www.eso.org/public/images/potw1414a/).*
 
