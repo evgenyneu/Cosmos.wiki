@@ -15,12 +15,12 @@ cosmosView.settings.filledColor = UIColor.orangeColor()
 
 Star settings describe appearance of individual stars in the Cosmos.
 
-* **colorEmpty**: Background color of an empty star. Default: transparent.
-* **colorFilled**: Background color of a filled star. Default: `#FF9500` color.
 * **emptyBorderColor**: Border color of an empty star. Default: `#FF9500` color.
 * **emptyBorderWidth**: Width of the border for empty star. Default: 1 pixel.
+* **emptyColor**: Background color of an empty star. Default: transparent.
 * **filledBorderColor**: Border color of a filled star. Default: `#FF9500` color.
 * **filledBorderWidth**: Width of the border for a filled star. Default: 1 pixel.
+* **filledColor**: Background color of a filled star. Default: `#FF9500` color.
 * **fillMode**: Defines how the star is filled when the rating value is not a whole integer. It can either show full stars, half stars or stars partially filled according to the rating value. Default: `.Full`.
 * **starMargin**: Distance between stars. Default: `5`.
 * **starPoints**: Array of points for drawing the star with size of 100 by 100 pixels. Supply your points if you need to draw a different shape.
