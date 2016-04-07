@@ -21,7 +21,7 @@ Star settings describe appearance of individual stars in the Cosmos.
 * **filledBorderColor**: Border color of a filled star. Default: `#FF9500` color.
 * **filledBorderWidth**: Width of the border for a filled star. Default: 1 pixel.
 * **filledColor**: Background color of a filled star. Default: `#FF9500` color.
-* **fillMode**: Defines how the star is filled when the rating value is not a whole integer. It can either show full stars, half stars or stars partially filled according to the rating value. Default: `.Full`.
+* **fillMode**: Defines how the star is filled when the rating value is not a whole integer. It can either show full stars, half stars or stars partially filled according to the rating value. Default: `.Full`. When using in interface builder use these integer: Full = 0, Half = 1, Precise = 2
 * **starMargin**: Distance between stars. Default: `5`.
 * **starPoints**: Array of points for drawing the star with size of 100 by 100 pixels. Supply your points if you need to draw a different shape.
 * **starSize**: Size of a single star. Default: `20`.
