@@ -8,3 +8,5 @@ This error does not always show up. Here is how to fix it:
 
 * Select the "Cosmos" target in the "Pods" project.
 * Set the "Embedded Content Contains Swift Code" to "Yes" in the "Build settings".
+
+![tvOS embedded content contains swift](https://raw.githubusercontent.com/marketplacer/Cosmos/master/graphics/Screenshots/cosmos_tvOS_embedded_content_contains_swift.png)
