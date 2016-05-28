@@ -14,12 +14,6 @@ Carthage setup is not available for iOS 7 apps.
 CocoaPods setup method is not available for iOS 7 apps.
 
 
-    use_frameworks!
-
-    target "UsingCosmos" do
-      pod 'Cosmos', :git => 'https://github.com/marketplacer/Cosmos.git', :branch => 'ios-7-support'
-    end
-
 ## Why we use separate setup for iOS 7
 
 The reason iOS 7 support is not included in the  main setup methods is because the `if #available(iOS 8.0, *)` statement generates a warning in apps with a target greater than iOS 7.
