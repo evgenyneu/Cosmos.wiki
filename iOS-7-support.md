@@ -16,6 +16,6 @@ CocoaPods setup method is not available for iOS 7 apps.
 
 ## Why we use separate setup for iOS 7
 
-The reason iOS 7 support is not included in the  main setup methods is because the `if #available(iOS 8.0, *)` statement generates a warning in apps with a target greater than iOS 7. This will warning with show up for the majority of the library users who do not support iOS 7.
+The reason iOS 7 support is not included in the  main setup methods is because the `if #available(iOS 8.0, *)` statement generates a warning in apps with a target greater than iOS 7. This warning with show up for the majority of the library users who do not support iOS 7.
 
 > CosmosView.swift:368:8: warning: unnecessary check for 'iOS'; minimum deployment target ensures guard will always be true.
