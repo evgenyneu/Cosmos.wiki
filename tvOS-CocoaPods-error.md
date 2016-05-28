@@ -10,3 +10,8 @@ This error does not always show up but if it does here is how to fix it:
 * Set the "Embedded Content Contains Swift Code" to "Yes" in the "Build settings".
 
 ![tvOS embedded content contains swift](https://raw.githubusercontent.com/marketplacer/Cosmos/master/graphics/Screenshots/cosmos_tvOS_embedded_content_contains_swift.png)
+
+## Related materials
+
+* [tvOS issue](https://github.com/marketplacer/Cosmos/issues/11)
+* [Pull request](https://github.com/marketplacer/Cosmos/pull/27)
