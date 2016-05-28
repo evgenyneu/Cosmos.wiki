@@ -7,11 +7,12 @@ Simply add [CosmosDistrib.swift](https://github.com/marketplacer/Cosmos/blob/ios
 
 **Setup with Carthage (iOS 8+)**
 
-Alternatively, add `github "marketplacer/Cosmos" "ios-7-support"` to your Cartfile and run `carthage update`.
+Carthage setup is not available for iOS 7 apps.
 
 **Setup with CocoaPods (iOS 8+)**
 
-If you are using CocoaPods add this text to your Podfile and run `pod install`.
+CocoaPods setup method is not available for iOS 7 apps.
+
 
     use_frameworks!
 
