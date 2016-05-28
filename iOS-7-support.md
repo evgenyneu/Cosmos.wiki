@@ -1,4 +1,4 @@
-Use the following setup instruction if you need to support iOS 7. The version of the library for iOS 7 is implemented in the `ios-7-support` branch.
+Use the following setup method if you need to support iOS 7. The version of the library for iOS 7 is implemented in the `ios-7-support` branch.
 
 
 **Add source (iOS 7+)**
