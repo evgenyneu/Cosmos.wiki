@@ -14,7 +14,7 @@ Carthage setup is not available for iOS 7 apps.
 CocoaPods setup method is not available for iOS 7 apps.
 
 
-## Why we use separate setup for iOS 7
+## Why we use a separate source code for iOS 7?
 
 The reason iOS 7 support is not included in the  main setup methods is because the `if #available(iOS 8.0, *)` statement generates a warning in apps with a target greater than iOS 7. This warning with show up for the majority of the library users who do not support iOS 7.
 
