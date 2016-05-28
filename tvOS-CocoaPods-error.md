@@ -6,5 +6,5 @@ In a tvOS app that uses CocoaPods setup method it may show the following error w
 
 This error does not always show up. Here is how to fix it:
 
-* Select the "Cosmos" taget in the "Pods" project.
+* Select the "Cosmos" target in the "Pods" project.
 * Set the "Embedded Content Contains Swift Code" to "Yes" in the "Build settings".
