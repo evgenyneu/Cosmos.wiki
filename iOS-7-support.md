@@ -1,4 +1,4 @@
-Use the following setup method if you need to support iOS 7. The version of the library for iOS 7 is implemented in the `ios-7-support` branch.
+Use the following setup method if you need to support iOS 7. The version of the library for iOS 7 is implemented in the `ios-7-support` branch. This method supports Swift 2.2 version only.
 
 
 **Add source (iOS 7+)**
