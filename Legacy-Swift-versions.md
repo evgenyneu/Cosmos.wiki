@@ -3,6 +3,15 @@ Use the following setup instructions for the previous versions of the library if
 
 ## Swift 3.0 Xcode 8 beta
 
+#### Xcode 8 beta 2
+
+*Library version / git tag:* 3.0.0
+
+* *File:* [CosmosDistrib.swift](https://github.com/marketplacer/Cosmos/blob/3.0.0/Distrib/CosmosDistrib.swift)
+* *Carthage:* `github "marketplacer/Cosmos" ~> 3.0`
+* *CocoaPods:* `pod 'Cosmos', '~> 3.0'`
+
+
 #### Xcode 8 beta 1
 
 *Library version / git tag:* 2.0.0
@@ -10,6 +19,7 @@ Use the following setup instructions for the previous versions of the library if
 * *File:* [CosmosDistrib.swift](https://github.com/marketplacer/Cosmos/blob/2.0.0/Distrib/CosmosDistrib.swift)
 * *Carthage:* `github "marketplacer/Cosmos" ~> 2.0`
 * *CocoaPods:* `pod 'Cosmos', '~> 2.0'`
+
 
 ## Swift 2.2
 
