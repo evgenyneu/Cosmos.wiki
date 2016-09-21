@@ -1,7 +1,9 @@
 This is how to set and read Cosmos settings in Objective-C apps.
 
 1. Add [CosmosSettingsObjCBridge.swift](https://github.com/marketplacer/Cosmos/blob/master/Demo/CosmosSettingsObjCBridge.swift) to your project.
+
 1. Import swift code in your Objective-C file: `#import "YOUR_PRODUCT_MODULE_NAME-Swift.h"`
+
 1. Access Cosmos view settings from Objective-C code:
 
 ```ObjC
