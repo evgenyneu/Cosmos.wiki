@@ -40,11 +40,11 @@ Use the following setup instructions for the previous versions of the library if
 
 ## Swift 2.3
 
-*Git branch:* swift-2.3
+*Library version / git tag:* 0.0.1
 
 * *File:* [CosmosDistrib.swift](https://github.com/marketplacer/Cosmos/blob/swift-2.3/Distrib/CosmosDistrib.swift)
-* *Carthage:* `github "marketplacer/Cosmos" "swift-2.3"`
-* *CocoaPods:* `pod 'Cosmos', git: 'https://github.com/marketplacer/Cosmos.git', branch: 'swift-2.3'`
+* *Carthage:* `github "marketplacer/Cosmos" 0.0.1`
+* *CocoaPods:* `pod 'Cosmos', '0.0.1'`
 
 
 ## Swift 2.2
