@@ -43,7 +43,7 @@ Use the following setup instructions for the previous versions of the library if
 *Library version / git tag:* 0.0.1
 
 * *File:* [CosmosDistrib.swift](https://github.com/marketplacer/Cosmos/blob/swift-2.3/Distrib/CosmosDistrib.swift)
-* *Carthage:* `github "marketplacer/Cosmos" 0.0.1`
+* *Carthage:* `github "marketplacer/Cosmos" == 0.0.1`
 * *CocoaPods:* `pod 'Cosmos', '0.0.1'`
 
 
