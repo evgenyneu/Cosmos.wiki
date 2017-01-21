@@ -1,4 +1,4 @@
-The demo app contains a Performance screen that demonstrates how to use Cosmos in a table view. There is one nuance to be aware of if you are using Cosmos in a scrollview or a table view.
+The demo app contains a *Performance* screen that demonstrates how to use Cosmos in a table view. There is one nuance to be aware of if you are using Cosmos in a scrollview or a table view.
 
 After the user started scrolling, the scrollview does not pass touches to its subviews and CosmosView does not receive them. This may result in not receiving callbacks `didFinishTouchingCosmos` and `didTouchCosmos` when the scrollview is being scrolled.
 
