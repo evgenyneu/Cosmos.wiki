@@ -36,6 +36,13 @@ Use the text settings to style the optional text that is shown on the right edge
 * **textMargin**: Distance between the text and the stars. Default: `5`.
 
 
+## Custom images settings
+
+Supply images for the filled and empty stars.
+
+* **filledImage**: Image used for the filled portion of the star. By default the star is drawn from the array of points unless an image is supplied.
+* **emptyImage**: Image used for the empty portion of the star. By default the star is drawn from the array of points unless an image is supplied.
+
 ## Touch settings
 
 Touch settings describe the behaviour of Cosmos when used as in input.
