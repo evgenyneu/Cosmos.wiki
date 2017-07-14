@@ -38,10 +38,10 @@ Use the text settings to style the optional text that is shown on the right edge
 
 ## Custom images settings
 
-Supply images for the filled and empty stars.
+Supply images for the filled and empty stars. By default the star is drawn from the array of points unless an image is supplied.
 
-* **filledImage**: Image used for the filled portion of the star. By default the star is drawn from the array of points unless an image is supplied.
-* **emptyImage**: Image used for the empty portion of the star. By default the star is drawn from the array of points unless an image is supplied.
+* **filledImage**: Image used for the filled portion of the star.
+* **emptyImage**: Image used for the empty portion of the star.
 
 ## Touch settings
 
