@@ -4,8 +4,8 @@ Use the following setup instructions for the previous versions of the library if
 
 *Library version / git tag:* 11.0.3
 
-* *File:* [CosmosDistrib.swift](https://github.com/marketplacer/Cosmos/blob/11.0.3/Distrib/CosmosDistrib.swift)
-* *Carthage:* `github "marketplacer/Cosmos" ~> 11.0`
+* *File:* [CosmosDistrib.swift](https://github.com/evgenyneu/Cosmos/blob/11.0.3/Distrib/CosmosDistrib.swift)
+* *Carthage:* `github "evgenyneu/Cosmos" ~> 11.0`
 * *CocoaPods:* `pod 'Cosmos', '~> 11.0'`
 
 
