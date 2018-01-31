@@ -53,9 +53,19 @@ Touch settings describe the behaviour of Cosmos when used as in input.
 
 ## Reusing settings between multiple Cosmos views
 
+If you have multiple cosmos view that have same appearance, it can be useful to assign settings once and the reuse them in multiple cosmos views:
+
 ```Swift
 var settings = CosmosSettings()
 settings.starSize = 142
 cosmos1 = CosmosView(settings: settings)
 cosmos2 = CosmosView(settings: settings)
+```
+
+In addition, one can assign settings to cosmos view object:
+
+```
+var settings = CosmosSettings()
+...
+cosmos.settings = settings
 ```
