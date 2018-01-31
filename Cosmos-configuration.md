@@ -58,8 +58,8 @@ If you have multiple cosmos view that have same appearance, it can be useful to 
 ```Swift
 var settings = CosmosSettings()
 settings.starSize = 142
-cosmos1 = CosmosView(settings: settings)
-cosmos2 = CosmosView(settings: settings)
+var cosmos1 = CosmosView(settings: settings)
+var cosmos2 = CosmosView(settings: settings)
 ```
 
 In addition, one can assign settings to cosmos view object:
