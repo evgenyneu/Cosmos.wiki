@@ -1,4 +1,23 @@
-The demo app contains a *Performance* screen that demonstrates how to use Cosmos in a table view. There is one nuance to be aware of if you are using Cosmos in a scroll view or a table view.
+The demo app contains a *Performance* screen that demonstrates how to use Cosmos in a table view. The Cosmos view can be embedded in a table view cell. If you do so, make sure to call `prepareForReuse` when the cell is reused.
+
+```Swift
+public class PerformanceTableViewCell: UITableViewCell {
+  @IBOutlet var cosmosView: CosmosView!
+  
+  func update(_ rating: Double) {
+    cosmosView.rating = rating
+  }
+  
+  override public func prepareForReuse() {
+    // Ensures the reused cosmos view is as good as new
+    cosmosView.prepareForReuse()
+  }
+}
+```
+
+## Passing gestures from scroll view to Cosmos
+
+There is one nuance to be aware of if you are using Cosmos in a scroll view or a table view.
 
 After the user started scrolling, the scroll view does not pass touches to its subviews and `CosmosView` does not receive them. This may result in not receiving callbacks `didFinishTouchingCosmos` and `didTouchCosmos` when the scrollview is being scrolled.
 
