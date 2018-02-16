@@ -1,4 +1,4 @@
-The demo app contains a *Performance* screen that demonstrates how to use Cosmos in a table view. The Cosmos view can be embedded in a table view cell. If you do so, make sure to call `prepareForReuse` when the cell is reused.
+The demo app contains a *Performance* screen that demonstrates how to use Cosmos in a table view. The Cosmos view can be embedded in a table view cell. If you do so, make sure to call `prepareForReuse` function when the cell is reused.
 
 ```Swift
 public class PerformanceTableViewCell: UITableViewCell {
