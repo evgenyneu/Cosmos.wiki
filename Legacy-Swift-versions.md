@@ -1,5 +1,15 @@
 Use the following setup instructions for the previous versions of the library if you use an older version of Swift.
 
+
+## Swift 5.0 Xcode 10
+
+*Library version / git tag:* 19.0.3
+
+* *File:* [CosmosDistrib.swift](https://github.com/evgenyneu/Cosmos/blob/19.0.3/Distrib/CosmosDistrib.swift)
+* *Carthage:* `github "evgenyneu/Cosmos" ~> 19.0`
+* *CocoaPods:* `pod 'Cosmos', '~> 19.0'`
+
+
 ## Swift 4.2 Xcode 10
 
 *Library version / git tag:* 18.0.1
