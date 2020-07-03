@@ -1,3 +1,4 @@
+This is an example of how to show Cosmos view using SwiftUI.
 
 ```Swift
 import SwiftUI
