@@ -1,7 +1,9 @@
 
 ```Swift
 import SwiftUI
+import Cosmos
 
+// A SwiftUI wrapper for Cosmos view
 struct MyCosmosView: UIViewRepresentable {
     @Binding var rating: Double
 
@@ -12,10 +14,11 @@ struct MyCosmosView: UIViewRepresentable {
     func updateUIView(_ uiView: CosmosView, context: Context) {
         uiView.rating = rating
     
+        // Autoresize Cosmos view according to it intrinsic size
         uiView.setContentHuggingPriority(.defaultHigh, for: .vertical)
-    
         uiView.setContentHuggingPriority(.defaultHigh, for: .horizontal)
       
+        // Change Cosmos view settings here
         uiView.settings.starSize = 40
     }
 }
