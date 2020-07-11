@@ -25,7 +25,7 @@ struct MyCosmosView: UIViewRepresentable {
 }
 
 struct ContentView: View {
-  @State var rating = 3.0
+    @State var rating = 3.0
   
     var body: some View {
         MyCosmosView(rating: $rating)
