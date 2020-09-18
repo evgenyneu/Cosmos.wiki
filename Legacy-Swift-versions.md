@@ -1,6 +1,6 @@
 Use the following setup instructions for the previous versions of the library if you use an older version of Swift.
 
-## Xcode 11
+## Swift 5.1 Xcode 11
 
 *Library version / git tag:* 22.1.0
 
